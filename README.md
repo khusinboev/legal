@@ -17,6 +17,7 @@ _template/                  yangi loyiha uchun namuna ({{...}} joylarini toʻldi
 | Loyiha | Hujjat | Manzil (Play Console / App Store'ga shu yoziladi) |
 | --- | --- | --- |
 | Soʻzana (`uz.sozana.game`) | Maxfiylik siyosati | https://khusinboev.github.io/legal/sozana/privacy/ |
+| Lindro (`uz.lindro.app`) | Maxfiylik siyosati | https://khusinboev.github.io/legal/lindro/privacy/ |
 
 ## Yangi loyiha qoʻshish
 1. `_template/` ni nusxalang: `cp -r _template <loyiha-nomi>` (nom: kichik lotin harflari, tire bilan).
